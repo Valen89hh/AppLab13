@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1031848516758",
+    "project_id": "tecsup-app-android-rvv",
+    "storage_bucket": "tecsup-app-android-rvv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031848516758:android:b9004dc1533be5c8fa76b7",
+        "android_client_info": {
+          "package_name": "com.tecsup.applab13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-qxd-zcCEsst1-WoU_WFeUisLP8eGWU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031848516758:android:49d420dd947c7cbdfa76b7",
+        "android_client_info": {
+          "package_name": "com.tecsup.tecsupapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-qxd-zcCEsst1-WoU_WFeUisLP8eGWU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
